@@ -1,0 +1,30 @@
+{
+  "name": "harmanproject1",
+  "version": "1.0.0",
+  "description": "This is first projetc",
+  "keywords": [
+    "NA"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "NA"
+  },
+  "license": "ISC",
+  "author": "Amulya H S",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "NA"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cookie-parser": "^1.4.7",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "mongodb": "^4.2.2",
+    "mongoose": "^8.16.5",
+    "morgan": "^1.10.1"
+  }
+}

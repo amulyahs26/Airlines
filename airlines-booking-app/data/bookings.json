@@ -1,0 +1,16 @@
+[
+  {
+    "airline": "air india",
+    "source": "bengaluru",
+    "destination": "chennai",
+    "date": "2025-07-24",
+    "customerId": "123"
+  },
+  {
+    "airline": "emirates",
+    "source": "bengaluru",
+    "destination": "delhi",
+    "date": "2025-07-25",
+    "customerId": "456"
+  }
+]
